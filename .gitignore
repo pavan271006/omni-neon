@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.bak
+omni_v6/weights/
+python_env/
+app/docs/PORTABLE_FILES.json
+*.joblib
+saved_models/
+.omni-*

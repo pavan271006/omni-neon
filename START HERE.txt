@@ -1,0 +1,55 @@
+OMNI   /   Windows portable edition   /   6.0.0
+
+Getting started
+
+1. Extract the entire folder to a short local path, such as C:\Omni.
+   Leave the app, omni_v6 and python_env folders together.
+   Double-click Omni.exe. No Python installation or sign-in is required.
+
+2. Try Appointment attendance under Example datasets. It uses made-up data.
+   Choose Test accuracy, keep Missed as the target and select Fast.
+   Click Run test. If you use a laptop, keep it plugged in.
+
+3. Check how many missed visits Omni caught and how many it flagged by mistake.
+   Compare those numbers with your usual process. The overall percentage can
+   look good even if many rare outcomes were missed. Choose Save CSV to keep
+   every row of results. Unsaved results are temporary.
+
+Working with your own data
+
+Use one row per case and one column per fact. A target is the outcome that
+already happened, such as an order being returned. Choose that column.
+Use only facts you would know at the time of prediction. Remove names,
+contact details, outcome clues and unnecessary identifiers.
+
+Test accuracy        Check predictions against historical outcomes.
+Predict new rows     Use a second table with matching input column names.
+Train and save       Create a model to use later. Treat it as private data.
+Use saved model      Open only models you made or received from a trusted source.
+
+For dated data, check dates and group IDs before running. Some earlier rows
+may be left out so the same group cannot appear on both sides of a time
+split. If dates, groups or outcomes cannot be separated, check the columns
+and supply more history. Do not use a shuffled test to forecast future cases.
+
+Choosing a mode
+
+Fast is a good first check. Simple tries more methods and can take longer.
+Research includes models restricted to non-commercial research. This complete
+folder contains those files even when another mode is selected. Keep this
+build for permitted use. See app\docs\LICENSE_AUDIT.txt before sharing.
+Results are estimates. Check on new data before making decisions.
+
+If something goes wrong
+
+Use 64-bit Windows 10 or 11 with .NET Framework 4.8, at least 8 GB of memory
+and at least 13 GB of free space for the extracted files, plus room for your
+data. Allow more space if keeping the archive. A graphics card is optional.
+
+If the app will not run, extract all files again and check app\Verify files.cmd.
+If training runs out of memory, try Fast and select CPU under Device.
+If saving fails, close the file in Excel and choose a writable folder.
+
+The engine runs locally. Recent settings, temporary results and logs may be
+stored in the Windows user profile. Keep models, data and exports separate
+from the app when copying the folder.

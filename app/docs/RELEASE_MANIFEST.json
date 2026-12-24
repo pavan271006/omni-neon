@@ -1,0 +1,188 @@
+{
+  "version": "6.0.0",
+  "edition": "Omni Portable 6.0 - Fast, Simple and Research",
+  "release_sha256": "54169d8c75540ade9535b046460e24cfc61a0a2979d6a48fd92328bb0a7b309f",
+  "core_files": {
+    "Omni.exe": "5d65633e2e5ae146c2165cc0c9ecfc82959650953f38ce3dd757451ac452d5a8",
+    "START HERE.txt": "d3584f3b3f25c7237a197592bfde442eb28bcafe023921e3645653aa31addcd5",
+    "app/Studio.dll": "61200c13b4a8b4dcd0f920fe146066244575e2883bc743c8f1f37b6d446b689d",
+    "app/Verify files.cmd": "0202c249fcef29a80d4384c1b77e5240ccbc75411a3b173f208e5d84b047ee7c",
+    "app/combine_tables.py": "71b33341db3b8d56669a897f85ca1c156dd7b2762b7f85422691eb70fc189286",
+    "app/docs/LICENSE_AUDIT.txt": "72d6623f9323a1840e0b35578f7d5426ba7fd1fa9b746e8399dfa363489eb942",
+    "app/docs/THIRD_PARTY_NOTICES.txt": "4b2a27f4ed5478f288bfe247f22d395609eaf8c6f1299df6f0931d112e02c3ca",
+    "app/docs/verify_package.py": "ab18076a900638ce68a1a264a723478ccae4a6aa4a03421825766456587a957f",
+    "app/examples/Appointments.csv": "cf7a5e74953907e74f0d25d905084b065d5a585076420b46405d6f820410e59c",
+    "app/examples/Customer-retention.csv": "c241418106bd1d9fb5cff921f29e57964cf8b1ec2d224c2aacbc6714ebb770d5",
+    "app/examples/Store-sales.csv": "033a3f6449d8cf91b0d7d7f01fc5a832d2cb711074aaae99f040526873e05eaa",
+    "app/tests/benchmark_19.py": "73392de94e694b22960a97a0bce217d32e84e9b083201fb7ebaebab8caa9e126",
+    "app/tests/integration.py": "739b35aee4d78c7fbae94ecc42073660f651187210b81c0c15b5c3c5d6ef5944",
+    "app/tests/test_portable_audit.py": "308b6f795036cf8a0ae157e2a7a713ec18981c51e302d45cd879bd90643cdca7",
+    "app/tests/test_survival_ceiling.py": "bd4519afa72e6f8f74411af3df5cd4364817bf60cd139fcf627568d552098d9d",
+    "app/tests/test_training.py": "f76772d0fdf17af5af20a6a44e5bef1425434c97367f6a38e2f3a63603b02b2f",
+    "app/tests/test_v61_upgrades.py": "cd2c7061feb8d1a792536536a642a1ab6624f2c0059c2c805d7458b8637bf948",
+    "omni_v6/__init__.py": "139e0b5ed106dbce068940a05fd243ceb3cb3c6086e470d4e7706141fc3b417b",
+    "omni_v6/blender.py": "8529b6330a176806887f900aacb763da6f9344adb7b0114b2e2d943dbf6cce3f",
+    "omni_v6/distill.py": "1d335e6bd78db481626d12135fa6482c98ecd22d4b59f72a367d89d728bdb15f",
+    "omni_v6/estimator.py": "b4e89731d920b461d9d98edf09f630ce02d9108dc29a9d35897e7daae34b9cca",
+    "omni_v6/features.py": "ec80e2676bdd13f6960c7391bc3c60cc053a7c79f08ae1a08263ce50861cd228",
+    "omni_v6/hardware.py": "7bd202bb673bf11f163d1213cd868f95d7de8f6dc3b6006f96270e64a4cdd4b0",
+    "omni_v6/integrity.py": "0ecc3bf9c2360fc44699c7c9710075af59179eefaefb5ca60cb4c83dc51f70e8",
+    "omni_v6/models.py": "cd5f0a46aefaa05f48070396d0b6bbebe38700e7a5259d687a31cdff1c2dcaa9",
+    "omni_v6/outputs.py": "2d96063327877cc364acaeed83f51a2a29cf5d96b6c5ea2884287226097a6560",
+    "omni_v6/relational.py": "6e8066226eda2d1347ae4af184dda74c16f2eb9ddbe7543e9df7eaf874a5a5d5",
+    "omni_v6/rtdl_num_embeddings.py": "951e7b878af37710420158957d1fe937b209fe43db2caa1061b40ff63cc378af",
+    "omni_v6/runtime.py": "f10593758a539e43f448540e44c8126b35464873741ecb2dcefa1a44d813a3af",
+    "omni_v6/survival.py": "db861c5f550b70267ac1a1d73d17da9468e82c1006c6fc3015a349800adf3927",
+    "omni_v6/table_reader.py": "1751d6578591df94315274f32c655d0b56fb330761147e9fc303408940243541",
+    "omni_v6/tabm.py": "9b8479e4c295102507cba116a482d79c64525f74681af7a696bdf871e186601b",
+    "run_omni.py": "d6b1193ebb0b50f0468be4adbcc235c08a86d1edf89f34a766eadb61692fec57"
+  },
+  "weights": {
+    "omni_v6/weights/research_only/causilo/causilo.LICENSE": {
+      "bytes": 11343,
+      "sha256": "6d0ab8719b5fe481e93c8c20850e386c04bb966413c63e4fe8f8f76b2f2bd324",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/causilo/causilo.zip": {
+      "bytes": 165673,
+      "sha256": "7e6609feb379d1ea2a1a888a9f882e143133989aa299550a4565d316bd6f1885",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/causilo/config.json": {
+      "bytes": 215,
+      "sha256": "489670f1c479fa4aa49e77cf1080ae9f8899cad1ecf9dac3215dca77f243da97",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/causilo/model.safetensors": {
+      "bytes": 1108332156,
+      "sha256": "0f4e40f1ca671dd5d85cbb159e7e638606274f02bc73cdf861265a10fedbf3be",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/causilo_cls/LICENSE": {
+      "bytes": 8000,
+      "sha256": "37576a548615c370519871490ea8de02a286ea52428414ca67008772b5d85f29",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/causilo_cls/config.json": {
+      "bytes": 220,
+      "sha256": "900b2bbbab73ae8e681bab2e418ce8a38143785706e092505b691544cea68764",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/causilo_cls/model.safetensors": {
+      "bytes": 1100272392,
+      "sha256": "b378d856b0d4cf894426b5d2023db186c44b5e0d1b9261046ccb1f433bc99bf2",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/tabpfn35/config.json": {
+      "bytes": 36,
+      "sha256": "e4e6feaad553dabf2fbeb9cf9b235f11ca8b017790043974e5ae9fa88b4d09fb",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/research_only/tabpfn35/tabpfn-v3.5-20260909.safetensors": {
+      "bytes": 876027932,
+      "sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+      "commercial_ok": false
+    },
+    "omni_v6/weights/simple/large_classification.pt": {
+      "bytes": 854850034,
+      "sha256": "cc21484316949641cc3d65a7bb6c36cdea854cc569435755ff23b850018ec613",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/large_regression.pt": {
+      "bytes": 862909259,
+      "sha256": "745e0e5d97e4256d8a24cb61c2eecbd1128da6c83938c196b7589ea6f62e7421",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/medium_classification.pt": {
+      "bytes": 246117940,
+      "sha256": "70d6aee8fd13416300afead71a5145a40edb790952e2417d87f27b3f7e57793d",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/medium_regression.pt": {
+      "bytes": 250144651,
+      "sha256": "daa6a17420b5aed231007e5d2f9c712abe093b4f94b3e1189b178947a95fb725",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/nori_1_5.pt": {
+      "bytes": 83189556,
+      "sha256": "8cd053a411fc7e7b2ad348e1d37e09d865b422be05d41ef3c41167d7839d6ab6",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/tabicl_classification.ckpt": {
+      "bytes": 110368038,
+      "sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/tabicl_regression.ckpt": {
+      "bytes": 114324594,
+      "sha256": "0db9cb538f114e79026bf08f45f41ad8dd7ad2de2aaca9a5ca8cd3bd9748ae7a",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/tabsil15/config.json": {
+      "bytes": 734,
+      "sha256": "0b8d2571eafd8318fae0cb90cde0ad057946fabb619333bd98cc589288b749ea",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/tabsil15/model.safetensors": {
+      "bytes": 886253168,
+      "sha256": "6331968e6d5f6bdf41fe557cab9bc58a2de658cac1aed4ba5ab388d970c932e6",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/config.json": {
+      "bytes": 612,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/config_sentence_transformers.json": {
+      "bytes": 116,
+      "sha256": "061ca9d39661d6c6d6de5ba27f79a1cd5770ea247f8d46412a68a498dc5ac9f3",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/model.safetensors": {
+      "bytes": 90868376,
+      "sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/modules.json": {
+      "bytes": 349,
+      "sha256": "84e40c8e006c9b1d6c122e02cba9b02458120b5fb0c87b746c41e0207cf642cf",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/sentence_bert_config.json": {
+      "bytes": 53,
+      "sha256": "fc1993fde0a95c24ec6c022539d41cf6e2f7c9721e5415d6fb6897472a9cd4b7",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/special_tokens_map.json": {
+      "bytes": 112,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/tokenizer.json": {
+      "bytes": 466247,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/tokenizer_config.json": {
+      "bytes": 350,
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/vocab.txt": {
+      "bytes": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "commercial_ok": true
+    },
+    "omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/README.txt": {
+      "bytes": 10454,
+      "sha256": "7dfc82496ec33f906b5b0d6750c1e2397da6530c74d1ae3568c55bc2739125e7",
+      "commercial_ok": true
+    }
+  },
+  "v4_0_8_parent_sha256": "3f56262c684627ff6cbd10da8c26f9bfd055aad06532b7f26844998e0b2eabc8",
+  "v5_0_0_parent_sha256": "4576e502b321c69c06a08e9adcb6c0dc9812d7c1bd102c419462cfbd90b4765f",
+  "local_build": {
+    "parent_manifest_id": "982f693699034eed6feb31691b02da978a55311305e9cbe86f3c5e1128bafde2",
+    "ui_revision": "portable-20261222-verified"
+  }
+}

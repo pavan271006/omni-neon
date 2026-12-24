@@ -1,0 +1,26 @@
+# License Audit — Omni-Neon 6.0.0 Portable
+
+> **Note:** Check exact upstream license terms before any commercial or public redistribution. In particular, `tabpfn-v3.5` and `causilo` are **non-commercial research-only** and must be removed (`omni_v6/weights/research_only/`) prior to commercial distribution.
+
+## Model Weights Bundled
+| Component | Path | Size | License | Commercial-Safe? |
+|---|---|---:|---|---|
+| `TabSil-1.5` | `omni_v6/weights/simple/tabsil15/` | 845.2 MB | **Apache-2.0** | Yes |
+| `all-MiniLM-L6-v2` | `omni_v6/weights/simple/text_encoder/all-MiniLM-L6-v2/` | 87.3 MB | **Apache-2.0** | Yes |
+| `TabICLv2` (cls + reg) | `omni_v6/weights/simple/tabicl_*.ckpt` | 214.3 MB | **Apache-2.0** | Yes |
+| `Nori-1.5` (reg) | `omni_v6/weights/simple/nori_1_5.pt` | 79.3 MB | Open / V5 manifest terms | Verify per V5 `LICENSE_AUDIT.md` |
+| `Kumo-Medium` (cls + reg) | `omni_v6/weights/simple/medium_*.pt` | 473.3 MB | **OpenMDW-1.1** (`nvidia/Kumo-Tabular`) | Yes |
+| `Kumo-Large` (cls + reg) | `omni_v6/weights/simple/large_*.pt` | 1,717.8 MB | **OpenMDW-1.1** (`nvidia/Kumo-Tabular`) | Yes |
+| **`TabPFN-3.5`** | `omni_v6/weights/research_only/tabpfn35/` | 835.4 MB | **`tabpfn-3-5-license-v1.0` (Non-Commercial)** | **NO — Research Only** |
+| **`Causilo 1.5`** *(reg)* | `omni_v6/weights/research_only/causilo/` | 1,108.5 MB | **Nums AI Non-Commercial (`causilo.LICENSE`)** | **NO — Research Only** |
+| **`Causilo 1.5`** *(cls)* | `omni_v6/weights/research_only/causilo_cls/` | 1,100.3 MB | **Nums AI Non-Commercial (`LICENSE`)** | **NO — Research Only** |
+
+## Core Python Packages & Vendored Modules
+- `PyTorch`, `XGBoost`, `CatBoost`, `pydantic`, `pydantic-settings`, `huggingface_hub`, `safetensors`, `einops`, `pyarrow`, `requests`, `urllib3`: **Apache-2.0 / BSD-3 / MIT**
+- `LightGBM`, `scikit-learn`, `NumPy`, `SciPy`, `pandas`, `joblib`, `openpyxl`, `skrub`, `tabsil`, `tabpfn` (code), `python-dotenv`, `narwhals`, `cloudpickle`, `platformdirs`, `charset-normalizer`, `idna`: **MIT / BSD-3 / Apache-2.0**
+- Vendored `omni_v6/tabm.py` (Yandex Research `TabM`, **Apache-2.0**) and `omni_v6/rtdl_num_embeddings.py` (Yandex Research `rtdl-num-embeddings`, **MIT**): **100% Commercial-Safe** (zero external weights).
+
+## Mode Isolation
+- Default `simple` / `balanced` / `commercial` mode **strictly blocks** `tabpfn35`, `tabpfn35_rare_bal`, `causilo15`, and `causilo15_cls` via `omni_v6.integrity.is_model_allowed()`.
+- Only explicit `--mode research` / `--mode best` loads `omni_v6/weights/research_only/`.
+- Bundling `research_only/` locally enables zero-setup offline research on the user's machine; delete that single subfolder to produce a clean commercial-compatible copy.

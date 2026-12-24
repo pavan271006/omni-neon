@@ -1,0 +1,18 @@
+# Third-Party Notices — Omni-Neon 6.0.0 Portable
+
+This portable distribution bundles open-source runtimes, libraries, and model checkpoints from third parties.
+
+- **Python** (PSF License) — bundled isolated runtime (`python_env`).
+- **PyTorch / torchvision** (BSD-3-Clause) — CUDA 12.8 runtime.
+- **NumPy, SciPy, scikit-learn, pandas, joblib** (BSD-3-Clause).
+- **LightGBM** (MIT License) — Microsoft Corporation.
+- **XGBoost, CatBoost** (Apache-2.0 License).
+- **TabM** (`yandex-research/tabm`, Apache-2.0 License) — vendored in `omni_v6/tabm.py`.
+- **rtdl-num-embeddings** (`yandex-research/rtdl-num-embeddings`, MIT License) — vendored in `omni_v6/rtdl_num_embeddings.py` (used by `TabM Tree-PLE` and `RealMLP-PLR`).
+- **TabSil-1.5** (`aiden-jeon/tabsil-1-5`, Apache-2.0 License).
+- **TabICLv2** (`jingang/TabICL`, Apache-2.0 License).
+- **all-MiniLM-L6-v2** (`sentence-transformers/all-MiniLM-L6-v2`, Apache-2.0 License).
+- **Kumo-Medium / Kumo-Large / Nori-1.5** — `OpenMDW-1.1` (`nvidia/Kumo-Tabular`) and redistributed runtime components retained from Omni-Neon 5.0.0 (see V5 `THIRD_PARTY_NOTICES.md` for full upstream terms).
+- **TabPFN-3.5** (`Prior-Labs/tabpfn_3_5`, **`tabpfn-3-5-license-v1.0` Non-Commercial**) — isolated in `omni_v6/weights/research_only/tabpfn35/` strictly for local non-commercial research.
+- **Causilo 1.5** (Nums AI, Non-Commercial — see `omni_v6/weights/research_only/causilo/causilo.LICENSE` and `causilo_cls/LICENSE`) — regressor + classifier isolated in `omni_v6/weights/research_only/` strictly for local non-commercial research.
+- **skrub, pydantic, pydantic-settings, python-dotenv, safetensors, einops, kditransform, openpyxl, pyarrow, requests, urllib3, charset-normalizer, idna, cloudpickle, narwhals, platformdirs** — MIT / BSD-3 / Apache-2.0.
