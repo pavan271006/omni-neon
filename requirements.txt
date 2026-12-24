@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+lightgbm
+xgboost
+catboost
+openpyxl
+pyarrow
+torch
+safetensors
+einops
+pydantic
+python-dotenv
