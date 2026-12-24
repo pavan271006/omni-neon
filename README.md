@@ -35,7 +35,7 @@ See [docs/FINAL_19_DATASET_REPORT.md](docs/FINAL_19_DATASET_REPORT.md) for per-d
 ```bash
 git clone https://github.com/pavan271006/omni-neon.git
 cd omni-neon
-pip install -r requirements.txt huggingface_hub
+pip install -r requirements.txt
 python download_weights.py
 ```
 

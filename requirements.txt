@@ -1,15 +1,48 @@
+# Core tabular, IO, and utilities
 numpy
 pandas
 scipy
 scikit-learn
 joblib
+openpyxl
+xlrd
+pyarrow
+defusedxml
+psutil
+cloudpickle
+narwhals
+pydantic
+pydantic-settings
+python-dotenv
+PyYAML
+tqdm
+requests
+urllib3
+charset-normalizer
+idna
+fsspec
+filelock
+packaging
+
+# Gradient boosted decision trees
 lightgbm
 xgboost
 catboost
-openpyxl
-pyarrow
+
+# Deep learning, embeddings, and tabular model libraries
 torch
 safetensors
 einops
-pydantic
-python-dotenv
+huggingface_hub
+kditransform
+skrub
+numba
+pyvinecopulib
+tabsil
+tabpfn
+synthefy-nori
+
+# Notes:
+# - For NVIDIA CUDA PyTorch on Windows/Linux, install torch from https://pytorch.org/get-started/locally/
+# - Kumo-Medium / Kumo-Large / TabICLv2 require the `structured-data-models` package (installed from its upstream source/release).
+# - This file installs Python libraries only. Run `python download_weights.py` for commercial-safe model weights.
