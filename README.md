@@ -30,6 +30,19 @@ All **19 / 19 datasets (95 / 95 outer folds, 24.67 compute hours)** completed on
 
 See [docs/FINAL_19_DATASET_REPORT.md](docs/FINAL_19_DATASET_REPORT.md) for per-dataset results and methodology notes.
 
+## Quick Start (After Cloning)
+
+```bash
+git clone https://github.com/pavan271006/omni-neon.git
+cd omni-neon
+pip install -r requirements.txt huggingface_hub
+python download_weights.py
+```
+
+- Works on **Windows, Linux, and macOS** via `run_omni.py` (the `Omni.exe` GUI is Windows-only).
+- `download_weights.py` fetches the official **commercial-safe** weights (`Kumo-M/L`, `TabICLv2`, `TabSil-1.5`, `all-MiniLM-L6-v2`) directly from their upstream Hugging Face repos into `omni_v6/weights/simple/`.
+- Run `python download_weights.py --research` for upstream instructions on obtaining non-commercial research weights (`TabPFN-3.5`, `Causilo 1.5`) directly from their authors.
+
 ## Modes
 
 - **Fast:** Single-split GBDTs with cleaning and gated AutoFE/text.
